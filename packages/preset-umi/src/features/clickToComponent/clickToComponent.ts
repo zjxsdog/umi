@@ -45,8 +45,8 @@ import { ClickToComponent } from 'click-to-react-component';
 import React from 'react';
 
 const pathModifier = (path) => {
-  return path.startsWith('${api.paths.cwd}') ? path : '${
-          api.paths.cwd
+  return path.startsWith('${winPath(api.paths.cwd)}') ? path : '${
+          winPath(api.paths.cwd)
         }/' + path;
 }
 
